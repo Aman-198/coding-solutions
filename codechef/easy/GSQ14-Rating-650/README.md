@@ -32,7 +32,7 @@ Write a query which does the following
 **Language:** SQL  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T16:37:09.065Z  
+**Submitted:** 2027-01-01T07:52:36.491Z  
 
 ```sql
 /* Solution as follows */
