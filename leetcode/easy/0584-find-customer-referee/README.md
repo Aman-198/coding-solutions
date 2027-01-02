@@ -1,4 +1,4 @@
-# Find Customer Referee
+# Q4. Find Customer Referee
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
 
@@ -62,9 +62,9 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 408 ms (beats 88.27%)  
+**Runtime:** 424 ms (beats 75.51%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-29T05:17:53.067Z  
+**Submitted:** 2027-01-02T07:23:25.629Z  
 
 ```sql
 # Write your MySQL query statement below
